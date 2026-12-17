@@ -1,0 +1,3 @@
+pip install -r requirements.txt
+streamlit run app.py
+Lancer depuis ce dossier. Le premier lancement entraîne les 15 modèles.
